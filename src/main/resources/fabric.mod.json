@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "pvpinfo",
+  "version": "${version}",
+  "name": "PvP Info HUD",
+  "description": "Ping + rakibin cani, zirhi ve elindeki item.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.pvpinfo.PvpInfoClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
